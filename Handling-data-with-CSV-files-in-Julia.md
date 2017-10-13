@@ -7,6 +7,7 @@ Install the DataFrames package, which is the [Julia](https://mindmajix.com/julia
 `Make sure that all the installed packages are up-to-date: Pkg.update() `
 `How to do it...`
 `CSV files, as the name suggests, are files whose contents are separated by commas. CSV files can be accessed and read into the REPL process by executing the following steps:`
+
 `1.	Assign a variable to the local source directory of the file: s = "/Users/username/dir/iris.csv"`
 `2.	The readtable() command is used to read the data from the source. The data is read in the form of a Julia `
 
