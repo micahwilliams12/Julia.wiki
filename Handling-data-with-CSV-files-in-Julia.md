@@ -15,10 +15,12 @@ Install the DataFrames package, which is the [Julia](https://mindmajix.com/julia
 
 `iris = readtable(s)`
 `Data can be written to CSV files from a Julia DataFrame using the following steps:`
+
 `1.	Create a data structure with some data inside it. For example, let's create a two-dimensional dataframe to view the the process of writing files of different formats better using DataFrames:`
 
 `df = DataFrame(A = 1:10, B = 11:20)`
 `o	The preceding command creates a two-dimensional dataframe with columns named A and B.`
+
 `2.	Now, the dataframe created in Step 1 can be exported to an external CSV file by using the following command:`
 
 `writetable("data.csv", df)`
